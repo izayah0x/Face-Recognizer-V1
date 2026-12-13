@@ -1,4 +1,4 @@
-# School Face Recognizer
+# School Face Recognizer V1
 
 A Python app that opens your webcam, recognizes faces in real time, and writes each person's name next to their face. You teach it by uploading photos or by adding faces straight from the camera.
 
